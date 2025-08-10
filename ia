@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>ChatGameGPT</title>
+  <style>
+    body {
+      background-color: #0d0d0d;
+      color: #00ffcc;
+      font-family: 'Courier New', monospace;
+      text-align: center;
+      padding: 40px;
+    }
+    h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+      text-shadow: 0 0 10px #00ffcc;
+    }
+    p {
+      font-size: 1.2em;
+      margin-bottom: 30px;
+    }
+    iframe {
+      border: 2px solid #00ffcc;
+      border-radius: 10px;
+      box-shadow: 0 0 20px #00ffcc;
+    }
+  </style>
+</head>
+<body>
+  <h1>🤖 ChatGameGPT</h1>
+  <p>Tu copiloto gamer digital. ¡Habla conmigo y desbloquea el siguiente nivel!</p>
+
+  <iframe
+    allow="microphone;"
+    width="350"
+    height="430"
+    src="https://console.dialogflow.com/api-client/demo/embedded/bf56881c-1c17-4396-a7c9-cb28d3b96714">
+  </iframe>
+</body>
+</html>
